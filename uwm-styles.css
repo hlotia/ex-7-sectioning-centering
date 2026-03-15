@@ -1,0 +1,44 @@
+body {
+    margin: 0px;
+}
+
+.site-header {
+    background-color: darkgrey;
+    margin:auto;
+    padding: 20px;
+}
+
+article {
+    background-color: rgb(255, 220, 20);
+    padding: 40px;
+}
+    .academics {
+        background-color: rgb(219, 187, 2);
+        padding:10px;
+    }
+    .research {
+        background-color: rgb(219, 187, 2);
+        padding: 10px;
+    }
+    .ent {
+        background-color: rgb(219, 187, 2);
+        padding: 10px;
+    }
+
+aside {
+    background-color: rgb(76, 97, 76);
+    color: rgb(218, 217, 217);
+    padding: 40px;
+}
+
+footer {
+    background-color: lightblue;
+    padding: 40px;
+}
+    .footer-nav {
+        border-bottom: 5px solid black; 
+    }
+
+    address {
+        padding-top: 10px;
+    }
